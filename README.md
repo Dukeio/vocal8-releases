@@ -25,7 +25,7 @@ Your speech is turned into text on your Mac using Whisper, so it works without t
 
 - **Works offline.** Speech-to-text runs on your Mac.
 - **Tidies up as you go.** Adds punctuation and capitals, removes "um" and "uh", and turns "number one... number two..." into a proper list. Long dictations get split into paragraphs.
-- **Learned Words.** If Vocal8 keeps mishearing a name, teach it once (for example "Shivon" → "Siobhan") and it's fixed from then on.
+- **Learned Words.** If Vocal8 keeps mishearing a name or term, teach it once (for example "jason" → "JSON") and it's fixed from then on.
 - **Hands-free mode.** Hold the key for 2 seconds and it keeps recording after you let go. Stop it with another hold or a phrase like "that's it". Off by default.
 - **Say "paste".** Ending a sentence with "paste" drops in whatever's on your clipboard.
 - **Your clipboard is safe.** Vocal8 puts back whatever you'd copied once your text is in. If something goes wrong, your dictation is still one click away under **Paste Last Dictation**.
